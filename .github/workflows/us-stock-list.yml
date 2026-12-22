@@ -1,0 +1,35 @@
+name: 미국 종목 목록 갱신
+on:
+  schedule:
+    - cron: "17 22 * * *" # 매일 한국 시간 오전 7시 17분
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/update_us_list.py"
+      - ".github/workflows/us-stock-list.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-stock-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 미국 종목 받기 및 검증
+        run: python3 tools/update_us_list.py data/us_stocks.tsv
+      - name: 변경된 목록만 반영
+        run: |
+          git add -- data/us_stocks.tsv
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "미국 종목 목록 갱신 $(date -u +%F)" -- data/us_stocks.tsv
+          git pull --rebase origin main
+          git push origin HEAD:main
