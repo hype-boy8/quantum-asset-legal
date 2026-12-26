@@ -1,4 +1,4 @@
-#updated	2026-12-25T02:39:43Z	12914
+#updated	2026-12-26T02:25:54Z	12911
 AAPL	애플	Apple Inc.
 MSFT	마이크로소프트	Microsoft Corporation
 NVDA	엔비디아	Nvidia Corp
@@ -3267,7 +3267,6 @@ COFS	초이스원 파이낸셜 서비스	ChoiceOne Financial Services Inc
 FITBI	피프스 서드 뱅코프 우선주 시리즈 I	Fifth Third Bancorp Depositary Shares Representing 1/1000th Perp Pref Shs
 GCGR	제너럴 캐탈리스트 글로벌	General Catalyst Global Resilience Merger Corp
 IPXX		Inflection Point Mach X Bleichroeder Corp.
-BCCQ	블라이크뢰더 애퀴지션 III	Inflection Point Mach X Bleichroeder Corp.
 ARQQ	아르킷 퀀텀	Arqit Quantum Inc
 ATNI	ATN 인터내셔널	ATN International Inc
 PEPG	펩젠	PepGen Inc.
@@ -3585,7 +3584,6 @@ GOGO	고고	Gogo Inc.
 VMD	비메드 헬스케어	Viemed Healthcare Inc
 TLNC	탈론 캐피털	Talon Capital Corp.
 SHIP	시너지 마리타임 홀딩스	Seanergy Maritime Holdings Corp
-BCCQU		Bleichroeder Acquisition III Units
 FOF		Cohen & Steers Closed End Opportunity Closed Fund
 EVMN	에보뮨	Evommune Inc.
 TCPC	블랙록 TCP 캐피털	BlackRock TCP Capital Corp
@@ -4466,8 +4464,8 @@ CPSS	컨슈머 포트폴리오 서비스	Consumer Portfolio Services Inc
 BWIV	블루 워터 애퀴지션 IV	Blue Water Acquisition Corp IV
 WHF	화이트호스 파이낸스	WhiteHorse Finance Inc
 BHFAO	브라이트하우스 파이낸셜 우선주 시리즈 B 6.75%	Brighthouse Financial 1000 Depositary Shares Representing 1 Pref Series B
-BLRKU		Bluerock Acquisition Units
 LATAU		Galata Acquisition II Units
+BLRKU		Bluerock Acquisition Units
 WHWK	화이트호크 테라퓨틱스	Whitehawk Therapeutics Inc.
 BAFN	베이퍼스트 파이낸셜	Bayfirst Financial Corp
 UXIN	우신 ADR	Uxin Ltd ADR
@@ -5102,7 +5100,6 @@ MMTXU		Miluna Acquisition Units
 DUOT	듀오스 테크놀로지 그룹	Duos Technologies Group Inc
 ONBPP	올드 내셔널 뱅코프 40 우선주 시리즈 A	Old National Bancorp 40 Depositary Shares Rep 1 Pref Shs Series A
 SBI		Western Asset Intermediate Muni Fund
-RACC	리서치 얼라이언스 III	Research Alliance Corporation III
 OKUR	온큐어 테라퓨틱스	Onkure Therapeutics Inc
 LCCCU		Lakeshore Acquisition III Units
 NTHI	니온 테크놀로지스 홀딩스	NeOnc Technologies Holdings Inc
@@ -6788,25 +6785,25 @@ BUSEP	퍼스트 뷰지 우선주 Series B 8.25%	First Busey Corp Dep Shs Repstg 
 HUBC	허브 사이버 시큐리티	Hub Cyber Security Ltd
 LGHL	라이온 그룹 홀딩스 ADR	Lion Group Holding Ltd ADR
 HCAI	화천 AI 파킹 매니지먼트 테크놀로지	Huachen AI Parking Management Technology Holding Co. Ltd
-IEAGR		Infinite Eagle Acquisition Rights
-TWLVR		Twelve Seas Investment III Rights Exp 21 Nov 2030
-BPACR		Blueport Acquisition Rights Exp 13 Feb 2027
-GIXXR		GigCapital9 Rights
-SSACR		SPACSphere Acquisition Rights
-CRANR		Crane Harbor Acquisition II Rights Exp 09 Dec 2030
-WSTNR		Westin Acquisition Rights Exp 17 Sep 2030
-IGACR		Invest Green Acquisition Rights Exp 17 Nov 2030
-CTAAR		ClearThink 1 Acquisition Rights
+HCICR		Hennessy Capital Investment VIII Share Rights Exp 2nd Feb 2031
+SCIIR		SC II Acquisition Rights Exp 26 Nov 2030
+ADAMO	아다마스 트러스트 선순위채권 9.250% 만기 2031년	Adamas Trust 9 250 Senior Notes Due 2031
 ANABV	어냅티스바이오	AnaptysBio Inc
 NBRGR		Newbridge Acquisition Rights
-ADAMO	아다마스 트러스트 선순위채권 9.250% 만기 2031년	Adamas Trust 9 250 Senior Notes Due 2031
-IRHOR		Iron Horse Acquisitions II Rights Exp 11th July 2030
+HCACR		Hall Chadwick Acquisition Rights Exp 20th Nov 2030
+CRANR		Crane Harbor Acquisition II Rights Exp 09 Dec 2030
+TWLVR		Twelve Seas Investment III Rights Exp 21 Nov 2030
+PONOR		Pono Capital Four Rights
+SUMAR		SUMA Acquisition Rights Exp 05th Mar 2031
+BHAVR		BHAV Acquisition Rights
+NEWTO	뉴텍원 선순위채권 8.50% 만기 31년	Newtekone 8 50 Fixed Rate Senior Notes Due 2031
+SSACR		SPACSphere Acquisition Rights
+GIXXR		GigCapital9 Rights
+IEAGR		Infinite Eagle Acquisition Rights
+CTAAR		ClearThink 1 Acquisition Rights
 RFAMR		RF Acquisition III Rights
 KTWOR		K2 Capital Acquisition Rights
-HCICR		Hennessy Capital Investment VIII Share Rights Exp 2nd Feb 2031
-VSECU		Vse Corporation Tangible Equity Units
-NEWTO	뉴텍원 선순위채권 8.50% 만기 31년	Newtekone 8 50 Fixed Rate Senior Notes Due 2031
-HCACR		Hall Chadwick Acquisition Rights Exp 20th Nov 2030
+IRHOR		Iron Horse Acquisitions II Rights Exp 11th July 2030
 BHFAL	브라이트하우스 파이낸셜 후순위 채권 6.250% 만기 2058년	Brighthouse Financial Junior Subordinated Debentures Exp 2058
 JSM	나비엔트 선순위 채권 6.000% 만기 2043년 12월	Navient 6 Prcnt Senior Notes Exp 15 Dec 2043
 RILYT	BRC 그룹 홀딩스 선순위채권 6.00% 만기 28년	BRC Group Holdings 6 00 Senior Notes Due 2028
@@ -6871,21 +6868,21 @@ GSRFR		GSR IV Acquisition Rights Exp 22nd Aug 2030
 EMISR		Emmis Acquisition Rights Exp 12th Sep 2030
 GIWWR		GigCapital8 Rights Exp 30th Sep 2030
 LKSPR		Lake Superior Acquisition Rights Exp 19th Sep 2030
-TRGSR		TRG Latin America Acquisitions Rights Exp 20th Feb 2031
-SUMAR		SUMA Acquisition Rights Exp 05th Mar 2031
-BHAVR		BHAV Acquisition Rights
-SCIIR		SC II Acquisition Rights Exp 26 Nov 2030
-HAVAR		Harvard Ave Acquisition Rights Expiry 03rd October 2025
-CRACR		Crown Reserve Acquisition I Rights Exp 06 Oct 2030
-TDWDR		Tailwind 2.0 Acquisition Rights Exp 07 Nov 2030
 ALISR		Calisa Acquisition Rights Exp 11 Sep 2030
 APACR		StoneBridge Acquisition II Rights Exp 09 Sep 2030
 IPEXR		Inflection Point Acquisition V Rights
+FMACR		Future Money Acquisition Rights
+MYXXR		Maywood Acquisition 2 Rights 24th Feb 2031
+TRGSR		TRG Latin America Acquisitions Rights Exp 20th Feb 2031
+VSECU		Vse Corporation Tangible Equity Units
+BPACR		Blueport Acquisition Rights Exp 13 Feb 2027
+WSTNR		Westin Acquisition Rights Exp 17 Sep 2030
+IGACR		Invest Green Acquisition Rights Exp 17 Nov 2030
 LAFAR		LaFayette Acquisition Rights Exp 24 Oct 2030
 DMIIR		Drugs Made In America Acquisition II Rights Exp 16 Sep 2030
-PONOR		Pono Capital Four Rights
-MYXXR		Maywood Acquisition 2 Rights 24th Feb 2031
-FMACR		Future Money Acquisition Rights
+TDWDR		Tailwind 2.0 Acquisition Rights Exp 07 Nov 2030
+CRACR		Crown Reserve Acquisition I Rights Exp 06 Oct 2030
+HAVAR		Harvard Ave Acquisition Rights Expiry 03rd October 2025
 AACPR		Apogee Acquisition Rights
 ARCLR		ARC Group Acquisition I Rights
 PECER		Peace Acquisition Rights Exp 19th May 2031
@@ -6927,30 +6924,30 @@ AFNXU		AfterNext Acquisition I Units
 BKT.RT.WI		BlackRock Income Rights When Issued Exp 20 Oct 2025
 GFR.RT.WI		Greenfire Resources Rights exp 15th Sep 2026
 BRW.RT.WI		Saba Capital Income And Opportunities Rights When Issued Expiry 28th October
-AFGB	아메리칸 파이낸셜 그룹 후순위 채권 5.875% 만기 2059년	American Financial Group 5 875 Subordinated Debentures Exp 2059
-AFGD	아메리칸 파이낸셜 그룹 후순위 채권 5.625% 만기 2060년	American Financial Group 5 625 Subordinated Debenture
 AEFC	아에곤 펀딩 컴퍼니 후순위 채권 5.100% 2049년 만기	Aegon Funding Company 5 10 Subordinated Notes due 2049
 AFGC	아메리칸 파이낸셜 그룹 후순위 채권 5.125% 만기 2059년	American Financial Group 5 125 Subordinated Debentures due 2059
-CCZ	컴캐스트 홀딩스 후순위 채권 2% 만기 2029년 10월	Comcast Holdings ZONES 2 Exchangeable Subor Debentures Exp 15 Nov 2029
+AFGB	아메리칸 파이낸셜 그룹 후순위 채권 5.875% 만기 2059년	American Financial Group 5 875 Subordinated Debentures Exp 2059
+AFGD	아메리칸 파이낸셜 그룹 후순위 채권 5.625% 만기 2060년	American Financial Group 5 625 Subordinated Debenture
 CELG.RT	브리스톨 마이어스 스퀴브	Bristol Myers Squibb Company Contingent Rights Exp 31 Dec 2030
+CCZ	컴캐스트 홀딩스 후순위 채권 2% 만기 2029년 10월	Comcast Holdings ZONES 2 Exchangeable Subor Debentures Exp 15 Nov 2029
 DUKB	듀크 에너지 후순위 채권 5.625% 만기 2078년 9월	Duke Energy Corporation 5.625% Junior Subordinated Debentures Exp 15 Sep 2078
-EAI	엔터지 아칸소 선순위 담보채권 4.875% 만기 2066년 9월	Entergy Arkansas First Mortgage Bonds 4.875 Series Exp 01 Sept 2066
-DTW	DTE 에너지 후순위 채권 시리즈 E 5.250% 만기 2077년	Dte Energy Company 5 25 Junior Subordinated Debentures due 2077 Series E
-ENJ	엔터지 뉴올리언스 선순위 담보채권 5.000% 만기 2052년	Entergy Orleans 5% Mortgage Bonds Series Exp 01 Dec 2052
 ELC	엔터지 루이지애나 선순위 담보채권 4.875% 만기 2066년	Entergy Louisiana Collateral Mortgage Bonds 4.875 Series Exp 01 Sept 2066
+EAI	엔터지 아칸소 선순위 담보채권 4.875% 만기 2066년 9월	Entergy Arkansas First Mortgage Bonds 4.875 Series Exp 01 Sept 2066
+ENJ	엔터지 뉴올리언스 선순위 담보채권 5.000% 만기 2052년	Entergy Orleans 5% Mortgage Bonds Series Exp 01 Dec 2052
 EMP	엔터지 미시시피 선순위 담보채권 4.900% 만기 2066년	Entergy Mississippi 4.90 First Mortgage Bonds Exp 1 Oct 2066
-GJT	스트라츠 트러스트 ABS - 올스테이트	STRATS SM Trust for Allstate Securities Certificates Series 2006-3
-GJR	스트라츠 트러스트 -프록터 앤 갬블 우선주 시리즈 2006-1	STRATS SM Floating Rate Structured Repackaged Asset Backed Gamble Securities
+DTW	DTE 에너지 후순위 채권 시리즈 E 5.250% 만기 2077년	Dte Energy Company 5 25 Junior Subordinated Debentures due 2077 Series E
 GJS	스트라츠 트러스트 ABS - 골드만삭스 우선주	Strats Sm Trust For Goldman Sachs Group Securities Certificates Series 2006-2
 GJO	스트라츠 SM 트러스트 월마트 우선주 시리즈 2005-4	STRATS SM Wal-Mart 4.65 Floating Rate STRATS Certificates Series 2005-4
+GJT	스트라츠 트러스트 ABS - 올스테이트	STRATS SM Trust for Allstate Securities Certificates Series 2006-3
+GJR	스트라츠 트러스트 -프록터 앤 갬블 우선주 시리즈 2006-1	STRATS SM Floating Rate Structured Repackaged Asset Backed Gamble Securities
 IPB	메릴린치 디파지터 6.0518% 인덱스 플러스 트러스트	Merrill Lynch Depositor Certificates Series 2003 1 Exp 15 May 2033
 RCB	레디 캐피털 선순위 채권 6.200% 만기 2026년 7월	Ready Capital 6 20 Senior Notes due 2026
 SFB	스티펄 파이낸셜 선순위 채권 5.200% 만기 2047년 10월	Stifel Financial 5 20 Senior Notes Exp 15th Oct 2047
 WRB.PRE	W. R. 버클리 후순위 채권 5.700% 만기 2058년 3월	WR Berkley 5.70 Subordinated Debentures Due 2058
 WRB.PRF	W. R. 버클리 후순위 채권 5.100% 만기 2059년 12월	W R Berkley 5.10% Subordinated Debentures Exp 2059
 UZD	어레이 디지털 인프라스트럭처 선순위채권 6.250% 만기 69년 9월	Array Digital Infrtre 6 250 Senior Notes due 2069
-DTB	DTE 에너지 후순위 채권 시리즈 G 4.375% 만기 2080년	DTE Energy 4 375 Junior Subordinated Debentures Series G due 2080
 AFGE	아메리칸 파이낸셜 그룹 후순위 채권 4.500% 만기 2060년	American Financial Group 4 500 Subordinated Debentures due 2060
+DTB	DTE 에너지 후순위 채권 시리즈 G 4.375% 만기 2080년	DTE Energy 4 375 Junior Subordinated Debentures Series G due 2080
 CNO.PRA	CNO 파이낸셜 그룹 후순위 채권 5.125% 만기 2060년 11월	CNO Financial Group 5 125 Subordinated Debentures
 UZE	어레이 디지털 인프라스트럭처 선순위채권 5.500% 만기 70년 3월	Array Digital Infrtre 5 500 Senior Notes due 2070
 WRB.PRH	W. R. 버클리 후순위 채권 4.125% 만기 2061년 3월	W.R. Berkley 4.125% Subordinated Debentures due 2061
