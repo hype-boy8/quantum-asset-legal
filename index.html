@@ -70,7 +70,7 @@ a:focus-visible { outline: 3px solid #3182F6; outline-offset: 4px; }
 <h1>Quantum Asset</h1>
 <p>직접 기록하고 계산하는 개인·가족 자산 장부</p>
 <p style="margin-top:16px">보유 자산과 이미 발생한 거래를 직접 입력하면 자산 합계, 구성 비중, 손익, 예상 배당과 세금 관련 한도 참고 수치를 한곳에서 확인할 수 있습니다.</p>
-<p style="margin-top:16px">Quantum Asset은 <strong>플래너피규어(Planar Figure)가 개발·운영하는 개인용 기록·계산 소프트웨어</strong>입니다. 이 사이트는 Quantum Asset 앱의 공식 소개와 지원을 제공합니다. Android 앱은 Google Play에서 받을 수 있습니다.</p>
+<p style="margin-top:16px">Quantum Asset은 <strong>플래너피규어(Planar Figure)가 개발·운영하는 개인용 기록·계산 소프트웨어</strong>입니다. 이 사이트는 Quantum Asset 앱의 공식 소개와 지원을 제공합니다. Android 앱은 Google Play에서, iOS 앱은 <a href="https://apps.apple.com/kr/app/id6842735516">App Store</a>에서 받을 수 있습니다.</p>
 <p style="margin-top:28px">
 <a href="https://play.google.com/store/apps/details?id=com.quantumasset.quantum_asset"
    style="display:inline-block;background:#3182F6;color:#fff;text-decoration:none;
@@ -87,6 +87,7 @@ a:focus-visible { outline: 3px solid #3182F6; outline-offset: 4px; }
 <li><strong>추이와 손익:</strong> 기록된 자산의 변화, 자산 구성 비중, 평가손익, 누적손익 및 이동평균 방식의 평균 취득가와 실현손익을 계산합니다.</li>
 <li><strong>배당 기록과 예상:</strong> 보유 수량과 주당 배당금 등을 입력하면 월별 예상 배당과 계좌별 내역을 보여줍니다. 수령한 배당을 기록하고 본인이 정한 목표의 달성률을 확인할 수 있습니다.</li>
 <li><strong>세금 관련 참고 계산:</strong> 연금저축·IRP 세액공제, ISA 납입·비과세, 해외주식 양도소득 기본공제, 금융소득 종합과세 관련 한도를 입력값에 따라 계산합니다. 개인별 절세 전략을 추천하거나 세금 신고를 대행하지 않습니다.</li>
+<li><strong>캡처로 담기:</strong> 지원 기기에서 잔고와 배당 캡처를 장부에 담을 수 있습니다. iPhone은 iOS 16 이상, iPad는 iPadOS 16 이상이 필요합니다. 일반 캡처와 직접 입력은 구독하거나 보상형 광고를 보지 않아도 무료입니다. 읽은 값은 저장 전에 확인합니다. 기본은 기기에서 읽고, ‘AI로 읽기’가 들어 있는 버전에서 앱 안에서 동의한 경우에만 구글 AI로 읽습니다. 금융기관의 계좌에 연결하는 방식이 아닙니다.</li>
 <li><strong>거래 기록 수정:</strong> 이미 발생한 매수·매도·배당 내역을 장부에 입력하거나 수정합니다. 앱의 ‘매수·매도’ 입력은 주문 접수가 아닙니다.</li>
 <li><strong>시세 참고:</strong> Google Sheets의 시세·환율 기능과 업비트 공개 시세를 참고해 평가액을 표시합니다. 가격은 지연되거나 실제 체결가와 다를 수 있습니다.</li>
 <li><strong>확인 알림:</strong> 국내·미국 시장 마감 후 장부 확인을 위한 알림을 켜거나 끌 수 있습니다. 종목 추천이나 매매 신호를 제공하는 알림이 아닙니다.</li>
@@ -104,12 +105,12 @@ a:focus-visible { outline: 3px solid #3182F6; outline-offset: 4px; }
 <li>앱에서 본인의 Google Drive에 장부용 Google Sheets를 만들거나 앱이 사용하는 장부를 연결합니다.</li>
 <li>자산·거래·배당 내역을 직접 입력하고 계산 결과를 확인합니다.</li>
 </ol>
-<p>개발자는 별도 자산정보 서버나 회원 데이터베이스를 운영하지 않습니다. 자산 기록은 이용자 본인의 Google Sheets에 저장됩니다. Google 접근 권한은 앱이 생성하거나 사용자가 앱에 허용한 파일을 다루는 <code>drive.file</code> 범위이며, 은행·증권·거래소 계정에 로그인하거나 금융기관의 거래 권한을 받지 않습니다.</p>
+<p>자산 기록은 이용자 본인의 Google Sheets에 저장되며, 개발자는 장부를 넘겨받지 않습니다. 고르는 기능인 ‘AI로 읽기’에 동의한 경우에만 이용자가 고른 캡처 사진을 개발자의 중계 서버를 거쳐 구글 AI로 보내 읽습니다. 동의하지 않으면 사진은 기기에서만 읽습니다. 이 기능은 앱 메뉴에 ‘AI로 읽기’ 스위치가 보이는 버전에서만 쓸 수 있습니다. 보내는 것과 보관 기간은 <a href="privacy.html">개인정보 처리방침</a> 5절에 있습니다. Google 접근 권한은 앱이 생성하거나 사용자가 앱에 허용한 파일을 다루는 <code>drive.file</code> 범위이며, 은행·증권·거래소 계정에 로그인하거나 금융기관의 거래 권한을 받지 않습니다.</p>
 <p style="margin-top:12px">앱을 삭제해도 Google Sheets의 기록은 남습니다. 완전 삭제 방법과 접근 권한 철회 방법은 <a href="delete.html">데이터 삭제 안내</a>에서 확인할 수 있습니다.</p>
 </section>
 <section aria-labelledby="pricing">
 <h2 id="pricing">이용 요금과 제공 범위</h2>
-<p>Quantum Asset 앱과 위 기록·계산 기능은 무료로 제공됩니다. 앱 내 유료 결제·구독 및 광고 SDK는 없습니다. 이 사이트는 앱 소개와 지원 문서를 제공하며, 별도의 금융상품이나 유료 상담을 판매하지 않습니다.</p>
+<p>Quantum Asset 앱과 위 기록·계산 기능은 무료로 제공됩니다. 무료 이용자는 요약·자산·배당·절세 화면에서 하단 탭 바 아래에 고정된 Google AdMob 배너를 볼 수 있고, 보상형 광고 시청을 선택할 수 있습니다. 광고 1편당 AI 캡처 1장을 주 3장까지 받을 수 있습니다. 프리미엄은 월 3,000원에 광고 없이 잔고와 배당을 합쳐 매달 30장을 읽는 선택 구독입니다(자동 갱신, 결제와 해지는 구입한 Google Play 또는 App Store에서 진행). 이 사이트는 앱 소개와 지원 문서를 제공하며, 별도의 금융상품이나 유료 상담을 판매하지 않습니다.</p>
 </section>
 <section aria-labelledby="operator">
 <h2 id="operator">개발자·운영자 및 공식 연결</h2>
@@ -125,13 +126,13 @@ a:focus-visible { outline: 3px solid #3182F6; outline-offset: 4px; }
 </section>
 <section lang="en" aria-labelledby="english">
 <h2 id="english">About Quantum Asset</h2>
-<p>Quantum Asset is a free record-keeping and calculation app developed and operated by Planar Figure, an independent one-person studio in South Korea. This website provides official app information and support. The Android app is available on Google Play. Users manually enter assets and past transactions; the app calculates totals, allocation, profit/loss, estimated dividends and reference tax limits. Records are stored in the user’s own Google Sheets. The app does not sell or broker financial products, execute trades, transfer or hold funds, or provide investment recommendations or personalized financial/tax advice. The app currently has no in-app purchases, subscriptions or advertising SDKs.</p>
+<p>Quantum Asset is a free record-keeping and calculation app developed and operated by Planar Figure, an independent one-person studio in South Korea. This website provides official app information and support. The app is available on Google Play and the App Store. Users manually enter assets and past transactions; the app calculates totals, allocation, profit/loss, estimated dividends and reference tax limits. Records are stored in the user’s own Google Sheets. An optional “AI reading” feature sends screenshots the user selects to Google’s Gemini API through the developer’s relay server, only in app versions that include the feature and only after in-app consent; without consent, screenshots are read on the device only. Both capture modes require iOS 16 or iPadOS 16 or later on Apple devices. Manual entry remains available on older supported devices. The app does not sell or broker financial products, execute trades, transfer or hold funds, or provide investment recommendations or personalized financial/tax advice. Free accounts may see a fixed banner below the tab bar on the Summary, Assets, Dividends and Tax screens and watch optional rewarded ads for up to three AI scans per week. Premium is an optional auto-renewing subscription on Google Play or the App Store. It removes ads and includes up to 30 AI scans per calendar month for KRW 3,000 per month in South Korea.</p>
 </section>
 </main>
 <nav aria-label="서비스 안내" style="margin-top:32px">
 <a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a><a href="delete.html">데이터 삭제</a>
 </nav>
-<footer>Quantum Asset · 운영 · Operated by 플래너피규어(Planar Figure)<br>문의 <a href="mailto:planarfigure@gmail.com">planarfigure@gmail.com</a><br>앱 소개 업데이트: 2026년 12월 4일</footer>
+<footer>Quantum Asset · 운영 · Operated by 플래너피규어(Planar Figure)<br>문의 <a href="mailto:planarfigure@gmail.com">planarfigure@gmail.com</a><br>앱 소개 업데이트: 2026년 12월 28일</footer>
 
 </div>
 </body>
